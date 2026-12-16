@@ -21,11 +21,11 @@ jobs:
           java-version: "17"
 
       - name: إعداد Android
-        uses: android-actions/setup-android@v3
+        uses: uses: android-actions/setup-android@v4
 
       - name: تثبيت أدوات Android
         run: |
-          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+           "platforms;android-35" "build-tools;35.0.0"
 
       - name: إعداد Gradle
         uses: gradle/actions/setup-gradle@v4
