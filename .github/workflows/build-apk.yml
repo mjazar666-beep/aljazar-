@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-lates
     steps:
       - name: تنزيل ملفات المشروع
         uses: actions/checkout@v4
