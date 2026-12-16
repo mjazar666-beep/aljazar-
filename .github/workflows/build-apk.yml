@@ -21,7 +21,7 @@ jobs:
           java-version: "17"
 
       - name: إعداد Android
-        uses: uses: android-actions/setup-android@v4
+       uses: android-actions/setup-android@v4
 
       - name: تثبيت أدوات Android
         run: |
