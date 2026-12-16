@@ -9,7 +9,8 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-lates
+    runs-on: ubuntu-latest
+
     steps:
       - name: تنزيل ملفات المشروع
         uses: actions/checkout@v4
@@ -21,11 +22,12 @@ jobs:
           java-version: "17"
 
       - name: إعداد Android
-       uses: android-actions/setup-android@v4
+        uses: android-actions/setup-android@v3
 
       - name: تثبيت أدوات Android
         run: |
-           "platforms;android-35" "build-tools;35.0.0"
+          yes | sdkmanager --licenses
+          sdkmanager --install "platforms;android-35" "build-tools;35.0.0"
 
       - name: إعداد Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -43,3 +45,4 @@ jobs:
         with:
           name: almubdi-apk
           path: project/app/build/outputs/apk/debug/app-debug.apk
+
