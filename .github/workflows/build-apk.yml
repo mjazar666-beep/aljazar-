@@ -38,7 +38,7 @@ jobs:
 
       - name: فك ملفات المشروع وبناء APK
         run: |
-          unzip -q almubdi_store_source.zip -d project
+          unzip -q almubdi_firebase_connected_source.zip -d project 
           cd project
           gradle assembleDebug
 
