@@ -10,7 +10,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-lates
-steps:
+    steps:
       - name: تنزيل ملفات المشروع
         uses: actions/checkout@v4
 
